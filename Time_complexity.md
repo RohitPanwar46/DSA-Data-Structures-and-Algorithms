@@ -11,14 +11,16 @@
 ### O(n²) and above → dangerous for large data
 
 ### O(2ⁿ), O(n!) → only for small inputs or brute force
----
+
 
 # Time and Space complexity in Recursion
 
 ## Time Complexity
-We have two methods to calculate time complexity
+We have two methods to calculate time complexity in Recursion
 
+```
 1. Recurrence relation
+```
 
 ```
  2. TC = total no. of recursion call * work in each call
